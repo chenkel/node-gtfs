@@ -28,7 +28,7 @@
     "csv": "~0.4.1",
     "mongoose": "~3.8.21",
     "mongodb": "~8.0.0",
-    "request": "~2.51.0",
+    "request": "~2.88.2",
     "underscore": "~1.13.9",
     "unzip2": "~0.2.5"
   },
