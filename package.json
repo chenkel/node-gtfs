@@ -29,7 +29,7 @@
     "mongoose": "~3.8.21",
     "mongodb": "~1.4.26",
     "request": "~2.51.0",
-    "underscore": "~1.7.0",
+    "underscore": "~1.13.9",
     "unzip2": "~0.2.5"
   },
   "keywords": [
